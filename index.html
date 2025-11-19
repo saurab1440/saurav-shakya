@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Saurab Shakya — Introduction</title>
+  <meta name="description" content="Introduction page for Saurab Shakya — beginner web designer & developer based in Japan." />
+  <!-- Link to external stylesheet (will be created next) -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Fallback fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="site">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h1 class="name">Saurab Shakya</h1>
+          <p class="tag">Student in Japan</p>
+          <p class="intro">I build clean, luxurious-feeling pages. Graduating in March and preparing to move into a full-time role in Japan — currently learning web design, coding, and growing my portfolio.</p>
+          <div class="hero-cta">
+            <a href="#portfolio" class="btn">View Portfolio</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <!-- Placeholder image: replace with your photo.jpg -->
+          <div class="photo-frame">
+            <img src="sb.jpeg" alt="Photo of Saurab Shakya" id="profilePhoto">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>Hi — I’m <strong>Saurab</strong>. I’m currently living in Japan as a student and will graduate in March. I’m passionate about web design with a focus on simple, elegant UI and clean code. I also enjoy table tennis and learning new web technologies in my free time.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+          <li>HTML &amp; CSS (responsive layouts)</li>
+          <li>Basic JavaScript</li>
+          <li>UI design principles</li>
+          <li>Learning: React / Tailwind / Accessibility</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education" class="section education">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="edu-list">
+          <div class="edu-item">
+            <h3>KYOTO COMPUTER GAKUIN  (JAPAN)</h3>
+            <p>Currently a student — expected graduation: <strong>March</strong>.</p>
+          </div>
+          <div class="edu-item">
+            <h3>Background</h3>
+            <p>From Nepal — interested in craftsmanship, web, and digital design.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio">
+      <div class="container">
+        <h2>Portfolio</h2>
+        <p class="muted">Projects I’m working on — more coming soon.</p>
+        <div class="projects-grid">
+          <article class="project">
+            <div class="project-media"> <img src="project1.jpg" alt="Project 1 preview"> </div>
+            <h3>Website Design</h3>
+            <p>Creative Agency Website-
+A modern, dark-themed agency landing page designed with clean typography and a premium visual layout. Focuses on clarity, luxury aesthetics, and strong user experience.</p>
+          </article>
+          <article class="project">
+            <div class="project-media"> <img src="project2.jpg" alt="Project 2 preview"> </div>
+            <h3>Mobile App UI</h3>
+            <p>Dashboard Mobile App Concept-
+A sleek mobile UI dashboard built with a minimalist layout and subtle gradients. Designed to enhance user interaction while maintaining a smooth, high-end visual feel.</p>
+          </article>
+          <article class="project">
+            <div class="project-media"> <img src="project3.jpg" alt="Project 3 preview"> </div>
+            <h3>Graphic Design</h3>
+            <p>Dream Big Poster Design-
+A simple yet elegant poster concept combining gold accents and minimal illustrations. Created to showcase luxury branding with inspirational visual storytelling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals" class="section goals">
+      <div class="container">
+        <h2>Goals</h2>
+        <ul>
+          <li>Secure a full-time developer/designer role in Japan.</li>
+          <li>Build a polished portfolio with case studies.</li>
+          <li>Learn React and production-grade tooling.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="muted">Want to work together or have questions? Send a message.</p>
+        <form id="contactForm" class="contact-form" action="#" method="POST">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your Name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Hi Saurab, ..." required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Message</button>
+            <button type="reset" class="btn secondary">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2025 Saurab Shakya • Based in Japan</p>
+        <nav class="footer-nav">
+          <a href="#about">About</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
